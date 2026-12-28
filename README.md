@@ -1,14 +1,23 @@
-## Hi there, I'm Faza 👋
+# Faza Mumtaz
 
-**Nursing student who enjoys building web apps** with React, TypeScript, and Cloudflare.
+**Nursing student and web developer** building simple, practical tools for nursing education and elderly care.
 
-- 🎓 Bachelor of Nursing, Universitas Insan Mahardika
-- 🌐 Nursing24, a class web app for schedules and assignments: https://nursing24.my.id
-- 🩺 DESILA, early detection and education for older adults: https://desila.my.id
-- 🛠️ Focus: simple apps that support nursing study and care
+📍 Cirebon, Indonesia · 🎓 Nursing student, Universitas Insan Mahardika
 
-### Tech Stack
+### Selected projects
 
-<p>
-  <img src="https://skillicons.dev/icons?i=js,ts,react,vite,html,css,cloudflare,git" alt="JavaScript, TypeScript, React, Vite, HTML, CSS, Cloudflare, Git">
-</p>
+| Project | What it does | Built with |
+|---|---|---|
+| [DESILA](https://desila.my.id) | Early screening and health education for older adults | JavaScript, Cloudflare, PostgreSQL |
+| [Nursing24](https://nursing24.my.id) | Class schedules, assignment deadlines, and email reminders | React, Vite, Cloudflare |
+| [Ruas Anatomi](https://ruas-anatomi.pages.dev) | Interactive 3D anatomy practice | Rust |
+
+Source code for these projects is private.
+
+### Tech stack
+
+JavaScript · React · Vite · Rust · Python · PostgreSQL · Cloudflare
+
+### Links
+
+[Portfolio: graphic design and video](https://portofolio-fazamumtaz.pages.dev)

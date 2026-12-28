@@ -16,6 +16,10 @@ Source code for these projects is private.
 
 ### Tech stack
 
+<p>
+  <img src="https://skillicons.dev/icons?i=js,react,vite,rust,py,postgres,cloudflare" alt="JavaScript, React, Vite, Rust, Python, PostgreSQL, Cloudflare">
+</p>
+
 JavaScript · React · Vite · Rust · Python · PostgreSQL · Cloudflare
 
 ### Links
